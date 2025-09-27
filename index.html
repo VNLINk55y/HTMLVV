@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h1> <u>HTML CƠ BẢN</u> </h1>
+        <p>
+            <ol type="I">
+                <li>HTML CẤU TRÚC CƠ BẢN </li>
+                <ul>
+                    <li>
+                        <code>Mọi trang HTML bắt đầu bằng &lt;!DOCTYPE html&gt; (khai báo loại tài liệu).</code>
+                    </li>
+                    <li>
+                        <code>Thẻ &lt;html&gt; là gốc, bên trong có 2 phần:</code>
+                    </li>
+                    <ul>
+                        <li>
+                            <code>&lt;head&gt;: chứa tiêu đề, khai báo ngôn ngữ, charset, liên kết CSS, JS.</code>
+                        </li>
+                        <li>
+                            <code>&lt;body&gt;: chứa nội dung hiển thị trên trang.</code>
+                        </li>
+                    </ul>
+
+                </ul>
+                <hr>
+                <em>
+                    <u> ví dụ :</u>
+                </em>
+                <p>
+        <pre>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang=&quot;vi&quot;&gt;
+    &lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;title&gt;Trang HTML đầu tiên&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+    &lt;h1&gt;Xin chào HTML!&lt;/h1&gt;
+    &lt;p&gt;Đây là đoạn văn bản đầu tiên.&lt;/p&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+        </pre>
+                </p>
+                <li>
+                    <p> HTML THẺ H1-H6</p>
+                </li>
+                <ul>
+                    <li>
+                        <code>Thẻ tiêu đề: &lt;h1&gt; đến &lt;h6&gt; (từ lớn đến nhỏ)</code>
+                    </li>
+                    <li>
+                        <code>Thẻ đoạn văn: &lt;p&gt;.</code>
+                    </li>
+                    <li>
+                        <code><pre>Thẻ trang trí chữ: &lt;b&gt; (đậm), &lt;i&gt; (nghiêng), &lt;u&gt; (gạch chân), &lt;mark&gt; (highlight).</pre></code>
+                    </li>
+                </ul>
+                <hr>
+                <em>
+                    <u>ví dụ :</u>
+                </em>
+                <p>
+                    <pre><code>&gt;&lt;h2&gt;Thẻ văn bản&lt;/h2&gt;
+&lt;p&gt;Đây là &lt;b&gt;chữ đậm&lt;/b&gt;, &lt;i&gt;chữ nghiêng&lt;/i&gt;, và &lt;mark&gt;chữ được highlight&lt;/mark&gt;.&lt;/p
+                    </code></pre>
+                </p>
+                <li> LIÊN KẾT HÌNH ẢNH IMG </li>
+                <ul><li>
+                <code>
+                    Liên kết: &lt;a href=&quot;URL&quot;&gt;Nội dung&lt;/a&gt;.
+    Có thể thêm target=&quot;_blank&quot; để mở tab mới.
+                </code>
+                </li></ul>
+                <ul><li>
+                <code> Hình ảnh: &lt;img src=&quot;link&quot; alt=&quot;mô tả&quot;&gt;.</code>
+                </li></ul>
+                <hr>
+                <em><u>
+                    ví dụ :
+                </u></em>
+                <p>
+                    <pre><code>&lt;a href=&quot;https://www.google.com&quot; target=&quot;_blank&quot;&gt;Đi đến Google&lt;/a&gt;
+&lt;br&gt;
+&lt;img src=&quot;https://via.placeholder.com/150&quot; alt=&quot;Ảnh ví dụ&quot;&gt;
+</code></pre>
+                </p>
+                <li>DANH SÁCH VÀ BẢNG</li>
+                <ul>
+                    <li>
+                        <code> sách không thứ tự: &lt;ul&gt;&lt;li&gt;...&lt;/li&gt;&lt;t;.</code>
+                    </li>
+                    <li>
+                    <code>Danh sách có thứ tự: &lt;ol&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ol&gt;.</code>
+                    </li>
+                    <li>
+                    <code> Bảng: &lt;table&gt;&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;.</code>
+                    </li>
+                </ul>
+                <hr>
+                <em><u> ví dụ :</u></em>
+                <p>
+                    <pre>
+                <code>
+                            &lt;h3&gt;Danh sách&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Táo&lt;/li&gt;
+      &lt;li&gt;Cam&lt;/li&gt;
+    &lt;/ul&gt;
+    
+    &lt;h3&gt;Bảng&lt;/h3&gt;
+    &lt;table border=&quot;1&quot;&gt;
+      &lt;tr&gt;
+        &lt;th&gt;Tên&lt;/th&gt;
+        &lt;th&gt;Tuổi&lt;/th&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;An&lt;/td&gt;
+        &lt;td&gt;20&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+                </code>
+                    </pre>
+                </p>
+                <li> FROM NHẬP DỮ LIỆU </li>
+                <ul>
+                    <li><code>Form cơ bản: &lt;form&gt;...&lt;/form&gt;.</code></li>
+                    <li><code>Các input hay dùng: text, password, checkbox, radio, submit.</code></li>
+                </ul>
+                <hr>
+                <em><u> ví dụ :</u></em>
+                <p>
+                    <pre><code>&lt;form&gt;
+  &lt;label&gt;Tên: &lt;input type=&quot;text&quot;&gt;&lt;/label&gt;&lt;br&gt;
+  &lt;label&gt;Mật khẩu: &lt;input type=&quot;password&quot;&gt;&lt;/label&gt;&lt;br&gt;
+  &lt;input type=&quot;checkbox&quot;&gt; Tôi đồng ý&lt;br&gt;
+  &lt;input type=&quot;submit&quot; value=&quot;Gửi&quot;&gt;
+&lt;/form&gt;
+</code></pre>
+                </p>
+            </ol>
+            <hr>
+            <em><u> Ảnh Gái Xinh </u></em>
+            <table>
+                <thead>
+                    <tr>
+                        <th> Gái Xinh </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="https://i.pinimg.com/1200x/20/c9/c1/20c9c195afc7a7407f89fb5f05b3e490.jpg" alt=" ảnh gái xinh " width="200"></td>
+                    </p>
+</body>
+</html>
